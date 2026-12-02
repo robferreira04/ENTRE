@@ -10,6 +10,13 @@ node_modules/
 dist/
 .vite/
 
+# Builds nativos do Capacitor
+android/.gradle/
+android/build/
+android/app/build/
+ios/build/
+ios/Pods/
+
 # Sistema
 .DS_Store
 *.log
