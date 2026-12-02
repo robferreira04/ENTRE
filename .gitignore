@@ -1,0 +1,15 @@
+# Segredos: nunca versionar
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependências e build
+node_modules/
+dist/
+.vite/
+
+# Sistema
+.DS_Store
+*.log
