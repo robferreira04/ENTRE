@@ -9,6 +9,7 @@ import BottomNav from './components/BottomNav'
 import Auth from './screens/Auth'
 import Inicio from './screens/Inicio'
 import Perfil from './screens/Perfil'
+import Conexao from './screens/Conexao'
 import EmBreve from './screens/EmBreve'
 
 const valido = (id) => WALLPAPERS.some((w) => w.id === id)
@@ -41,7 +42,7 @@ export default function App() {
   else {
     const abas = {
       inicio: <Inicio perfil={perfil} irPara={setAba} />,
-      conexao: <EmBreve titulo="Conexão" texto="Convide a pessoa que divide o céu com você (casal, amigos, irmãos, família). Em construção." />,
+      conexao: <Conexao session={session} />,
       jogos: <EmBreve titulo="Jogos" texto="Damas, ludo, quiz e desafios para dois, com ranking. Em construção." />,
       memorias: <EmBreve titulo="Memórias" texto="Cartas, feed privado e cápsula do tempo. Em construção." />,
       perfil: <Perfil perfil={perfil} session={session} wallpaper={local} trocarWallpaper={trocarWallpaper} atualizarPerfil={atualizarPerfil} sair={sair} />,

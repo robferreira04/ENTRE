@@ -37,6 +37,16 @@ p{margin:0;color:var(--ink-soft);line-height:1.5}
 .msg{font-size:14px;padding:10px 12px;border-radius:12px}
 .msg.err{background:rgba(255,90,110,.18);color:#ffc9d2}
 .msg.ok{background:rgba(90,230,160,.16);color:#c8ffe4}
+.connection-status{display:flex;align-items:flex-start;gap:12px}
+.status-dot{flex:0 0 auto;width:12px;height:12px;margin-top:5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(246,201,69,.14)}
+.status-dot.connected{background:#5be6a0;box-shadow:0 0 0 5px rgba(91,230,160,.14)}
+.connection-code{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 4px}
+.connection-code strong{font-size:clamp(30px,9vw,44px);line-height:1;letter-spacing:.2em;color:var(--gold);font-variant-numeric:tabular-nums}
+.copy-btn{flex:0 0 auto;padding:11px 14px}
+.code-hint{font-size:12px}
+.connection-divider{display:flex;align-items:center;gap:12px;color:var(--ink-soft);font-size:12px;text-transform:uppercase;letter-spacing:.16em}
+.connection-divider::before,.connection-divider::after{content:'';height:1px;flex:1;background:var(--glass-line)}
+.center-card{display:grid;place-items:center;min-height:100px}
 .nav{position:fixed;z-index:5;left:50%;transform:translateX(-50%);bottom:calc(var(--safe-b) + 14px);width:min(492px,calc(100% - 24px));display:flex;padding:8px;gap:2px}
 .nav button{position:relative;flex:1;border:0;background:none;padding:9px 2px 7px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--ink-soft);cursor:pointer}
 .nav button[aria-current=true]{color:var(--ink)}
